@@ -1,72 +1,17 @@
-# Build results
-[Dd]ebug/
-[Dd]ebugPublic/
-[Rr]elease/
-[Rr]eleases/
-x64/
-x86/
-[Ww][Ii][Nn]32/
-[Aa][Rr][Mm]/
-[Aa][Rr][Mm]64/
-bld/
-[Bb]in/
-[Oo]bj/
-[Ll]og/
-[Ll]ogs/
+# Rust build output
+/target/
+**/*.rs.bk
 
-# Visual Studio cache/options
-.vs/
-.vscode/
-
-# User-specific files
-*.rsuser
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-
-# Build Results
-*.dll
+# Windows build artifacts
 *.exe
 *.pdb
-*.cache
+*.dll
+*.lib
+*.exp
 
-# .NET Core
-project.lock.json
-project.fragment.lock.json
-artifacts/
-
-# NuGet Packages
-*.nupkg
-*.snupkg
-packages/
-.nuget/
-
-# Visual Studio profiler
-*.psess
-*.vsp
-*.vspx
-
-# ReSharper
-_ReSharper*/
-*.[Rr]e[Ss]harper
-
-# JetBrains Rider
-.idea/
-*.sln.iml
-
-# Windows image file caches
-Thumbs.db
-ehthumbs.db
-
-# Folder config file
-Desktop.ini
-
-# Recycle Bin used on file shares
-$RECYCLE.BIN/
-
-# VS Code directories
+# Logs and local files
+*.log
 .vscode/
-
-# Mac
-.DS_Store
+.idea/
+Thumbs.db
+Desktop.ini
